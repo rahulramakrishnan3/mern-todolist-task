@@ -1,0 +1,28 @@
+body {
+  background: linear-gradient(135deg, #f8fbff, #eaf2ff);
+}
+
+.card {
+  border-radius: 1rem;
+}
+
+.task-text.completed {
+  text-decoration: line-through;
+  color: #6c757d;
+}
+
+.task-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+@media (max-width: 576px) {
+  .task-actions {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .task-actions .btn {
+    flex: 1;
+  }
+}
